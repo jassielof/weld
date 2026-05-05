@@ -64,13 +64,13 @@ pub fn build(b: *std.Build) void {
         run_cli.addArgs(args);
     }
 
-    const lib = b.addLibrary(.{
+    const docs_lib = b.addLibrary(.{
         .name = mod_name,
         .root_module = lib_mod,
     });
 
     const docs = b.addInstallDirectory(.{
-        .source_dir = lib.getEmittedDocs(),
+        .source_dir = docs_lib.getEmittedDocs(),
         .install_dir = .prefix,
         .install_subdir = "docs",
     });

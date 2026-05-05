@@ -1,20 +1,12 @@
 {
   "folders": [
     {
-      "path": "../",
       "name": "Weld",
+      "path": "../",
     },
     {
-      "path": "../modules/dotenv",
-      "name": "DotEnv",
-    },
-    {
-      "path": "../modules/fangz",
-      "name": "Fangz",
-    },
-    {
-      "path": "../modules/yaml",
-      "name": "YAML",
+      "name": "Modules",
+      "path": "../modules",
     },
   ],
 }
